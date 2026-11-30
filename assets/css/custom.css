@@ -114,3 +114,63 @@ a:visited { color: #9c4a28; }
 @media screen and (max-width: 1023px) {
   .profile-card { max-width: 360px; margin: 0 auto 1.5em; }
 }
+
+/* More breathing room between the sidebar and the main text (desktop only) */
+@media screen and (min-width: 57.8125em) {
+  .page__inner-wrap { padding-left: 2.5em; }
+}
+
+/* Keep each email icon on the same line as its address */
+.profile-card__emails a { white-space: nowrap; font-size: 0.95em; }
+
+/* ==========================================================================
+   Homepage: single centered column (profile on top, About below)
+   ========================================================================== */
+#main.home {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2em 1.5em 3em;
+}
+
+.home__profile .profile-card { padding-top: 0; }
+
+.home__profile .profile-card__photo {
+  width: 170px !important;
+  height: 170px;
+}
+
+.home__profile .profile-card__name {
+  margin: 0 0 6px;
+  font-size: 1.6em;
+  color: #3b2f26;
+}
+
+.home__profile .profile-card__meta {
+  margin: 0 0 4px;
+  font-size: 0.85em;
+  color: #7a6a5c;
+}
+
+.home__profile .profile-card__emails {
+  margin: 12px 0 16px;
+  font-size: 0.85em;
+  line-height: 1.8;
+}
+
+.home__profile .profile-link { font-size: 0.8em; }
+
+.home__content { margin-top: 2.2em; }
+
+.home__title {
+  font-size: 1.5em;
+  text-align: center;
+  margin-bottom: 1em;
+}
+.home__title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 2px;
+  margin: 0.45em auto 0;
+  background: #d9b99b;
+}
