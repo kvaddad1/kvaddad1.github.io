@@ -174,3 +174,9 @@ a:visited { color: #9c4a28; }
   margin: 0.45em auto 0;
   background: #d9b99b;
 }
+
+/* Top menu keeps its brown color after a link has been visited */
+.masthead a,
+.masthead a:visited,
+.greedy-nav a:visited { color: #5a4636; }
+.masthead a:hover { color: #b4532a; }
