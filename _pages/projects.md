@@ -31,7 +31,7 @@ author_profile: true
 
 ## Talks, Posters & Events
 
-- **2026** — Lightning talk, Boston Women in Bioinformatics (BWIB), *People's Choice Award*; Talk, BCBB
+- **2026** — Lightning talk, BWIB & BCBB, *People's Choice Award*
 - **2025** — Structural Variant Codeathon, Baylor College of Medicine: CNVision+, a multimodal deep learning classifier (DNABERT-2 + DINOv3) to filter false-positive CNV calls from long-read sequencing [[GitHub]](https://github.com/collaborativebioinformatics/CNVision)
 - **2024** — TA & guest lecturer, Computational Genomics, Johns Hopkins University; Virtual career panelist, IGNITE Worldwide; Mentor, Women Mentoring Whiting (JHU) and AnitaB.org
 - **2023** — Talk, CSHL Genome Informatics; Posters, ACM BCB and WEMSA
@@ -39,3 +39,11 @@ author_profile: true
 - **2019** — Talk and poster, ISMB
 - **2017** — Poster, RECOMB, *Best Poster Award*
 - **2016** — Poster, IKDD CODS
+
+## Honors & Awards
+
+- **2026** — Official Logo Design Winner, Bioconductor Conference ([BioC 2026](https://bioc2026.bioconductor.org/))
+- **2026** — People's Choice Award, Lightning Talk, BWIB & BCBB
+- **2019–2020** — Tata Citation Award (2019, 2020) and IP Creation Award (2020), Tata Innovation Labs
+- **2017** — Best Poster Award, RECOMB
+- **2015** — Dean's List (top 5%), IIIT Hyderabad
