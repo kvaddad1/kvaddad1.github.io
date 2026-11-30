@@ -2,6 +2,8 @@
 permalink: /
 layout: home
 title: "About Me"
+seo_title: "Kavya Vaddadi - Ph.D. Candidate, Johns Hopkins University"
+description: "Computer Science Ph.D. candidate at Johns Hopkins University working on computational genomics, pangenomes, and reference bias."
 author_profile: false
 redirect_from: 
   - /about/

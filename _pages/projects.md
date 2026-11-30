@@ -1,6 +1,7 @@
 ---
 permalink: /projects/
 title: "Projects"
+description: "Research projects, internships, patents, and talks by Kavya Vaddadi."
 author_profile: true
 ---
 
