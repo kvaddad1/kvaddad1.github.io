@@ -25,11 +25,12 @@ author:
   name             : "Kavya Vaddadi"
   pronouns         : # example: "she/her"  
   pronouns         : "she/her/hers" 
-  bio              : "Ph.D. Student in Computer Science at Johns Hopkins University"
-  location         : "Baltiomore, MD"
+  bio              : "Ph.D. Candidate in Computer Science at Johns Hopkins University"
+  location         : "Baltimore, MD"
   employer         : "Johns Hopkins University"
   uri              : # URL
-  email            : "kvaddad1@jh.edu" 
+  email            : "kvaddad1@jh.edu"
+  email2           : "kvaddad1jhu@gmail.com"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
@@ -173,6 +174,7 @@ exclude:
   - package.json
   - tmp
   - vendor
+  - local
 keep_files:
   - .git
   - .svn
